@@ -3,7 +3,8 @@
   "description": "Shared Renovate defaults",
   "extends": [
     "config:recommended",
-    "group:allNonMajor"
+    "group:allNonMajor",
+    "helpers:pinGitHubActionDigests"
   ],
   "schedule": ["before 6am on the first day of the month"],
   "timezone": "Europe/Warsaw",
